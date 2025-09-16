@@ -1,30 +1,79 @@
-# Python cache
+# ======================
+# Python
+# ======================
 __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.manifest
+*.spec
 
-# Virtual environment
+# Bytecode cache
+*.pyc
+*.pyo
+*.pyd
 
+# ======================
+# Virtual Environments
+# ======================
+venv/
+.envrc
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ======================
+# Environment / Secrets
+# ======================
+.env
+*.env
+.env.*
+
+# ======================
 # Logs
+# ======================
 *.log
+logs/
+*.out
+*.err
 
-# OS junk
+# ======================
+# VS Code
+# ======================
+.vscode/
+*.code-workspace
+
+# ======================
+# OS files
+# ======================
 .DS_Store
 Thumbs.db
 
-# IDE / editor
-.vscode/
-.idea/
-
-# Local files
+# ======================
+# Data / PDFs (large, not code)
+# ======================
 *.pdf
-OllamaSetup.exe
+*.docx
+*.xlsx
+*.csv
 
+# ======================
+# Cache / Databases
+# ======================
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+.ipynb_checkpoints
+.mypy_cache/
+.pytest_cache/
+.cache/
 chroma_langchain_db/
-chroma.sqlite
-66e97c39-55ad-4e79-aa45-dd2781a9c128/
-Live Streaming Platform User Guide.pdf
-*.exe
-venv/
-.env

@@ -14,10 +14,9 @@ try:
     from utils import count_tokens
 except Exception:
     def count_tokens(s: str) -> int:
-        return len(s.split())
+        return len(s.split()) 
 
 load_dotenv()
-
 USE_OPENAI = bool(os.getenv("OPENAI_API_KEY"))
 
 if USE_OPENAI:
